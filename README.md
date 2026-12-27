@@ -1,15 +1,18 @@
-👋 **Привет, мир!** Меня зовут @alex-jienexa!
-Я *начинающий* разработчик, интересуюсь в различных аспектах программирования.
+___RU___ | EN (soon)
 
-Этот GitHub - моё портфолио по тому, что я сделал и что делаю на данный момент!
+Привет, я Alex JIenexa, ну или просто jiene или лепе.
+Я вечно-начинающий рзработчик, который создаёт различные проекты в самых разных областях.
+Прямо сейчас я на стадии изучения Fullstack-разработки.
 
-Если хотите связаться со мной - пишите на почту alexjienexa@gmail.com
+Навигация:
+- [Мои трофеи (от ryo-ma)](#мои-трофеи)
+- Мои проекты
 
-[Мой запасной вариант](https://github.com/alex-jievate)
+## Мои трофеи
+[![trophy]([https://github-profile-trophy.vercel.app/?username=alex-jienexa&theme=onedark](https://trophygithubreadmelang.cybee.dpdns.org/?username=alex-jienexa&theme=monokai))](https://github.com/ryo-ma/github-profile-trophy)
 
-- 👋 Hi, I’m @alex-jienexa!
-- 👀 I’m interested in doing some programming stuff
-- 📫 How to reach me:
-- - My email: alexjienexa@gmail.com
+## Мои проеты (TODO)
 
-
+- Puffy (foundry-marches) - Discord-приложение, которое позволяет проводить игры в жанре West Marches прямо в сервере.
+- Хрюша Повторюша Бот - простой бот для Telegram, который выводит изображение в ответ на определённое слово в чате.
+- 
