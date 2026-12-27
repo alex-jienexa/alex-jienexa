@@ -9,7 +9,7 @@ ___RU___ | EN (soon)
 - Мои проекты
 
 ## Мои трофеи
-[![trophy]([https://github-profile-trophy.vercel.app/?username=alex-jienexa&theme=onedark](https://trophygithubreadmelang.cybee.dpdns.org/?username=alex-jienexa&theme=monokai))](https://github.com/ryo-ma/github-profile-trophy)
+![trophy]([https://github-profile-trophy.vercel.app/?username=alex-jienexa&theme=onedark](https://trophygithubreadmelang.cybee.dpdns.org/?username=alex-jienexa&theme=monokai))
 
 ## Мои проеты (TODO)
 
