@@ -9,7 +9,7 @@ ___RU___ | EN (soon)
 - Мои проекты
 
 ## Мои трофеи
-![https://trophygithubreadmelang.cybee.dpdns.org/?username=alex-jienexa&theme=monokai]
+<img width=800 src="https://trophygithubreadmelang.cybee.dpdns.org/?username=alex-jienexa&theme=monokai&rank=-?&row=2&no-bg=true&no-frame=true"/>
 
 ## Мои проеты (TODO)
 
